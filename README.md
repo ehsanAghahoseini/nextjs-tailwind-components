@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js + Tailwind CSS Components
 
-## Getting Started
+A collection of beautiful, reusable, and production-ready UI components built with **Next.js** and **Tailwind CSS**.
 
-First, run the development server:
+Perfect for landing pages, authentication forms, pricing sections, and modern web applications. All components are copy-paste ready!
+
+## 🚀 Live Demo
+
+Check out the live preview:  
+[https://nextjs-tailwind-components.vercel.app](https://nextjs-tailwind-components.vercel.app)
+
+## 📦 Installation
+
+Run locally:
 
 ```bash
+git clone https://github.com/ehsanAghahoseini/nextjs-tailwind-components.git
+cd nextjs-tailwind-components
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view all components in action.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎨 Available Components
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Pricing Table** – Responsive pricing cards with toggle (monthly/yearly)
+- More components coming soon...
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- [Next.js](https://nextjs.org/) - React framework
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
+- [TypeScript](https://www.typescriptlang.org/) - Type safety
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 Premium Dashboard Templates
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+These free components are just a taste of what's possible.
 
-## Deploy on Vercel
+Get full production-ready SaaS dashboard templates (admin panels, analytics, multi-tenant support, authentication, and more) with lifetime updates and dedicated support:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+👉 [Join the Waitlist – Get 40% Launch Discount](https://example.com)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built for indie developers, startups, and agencies who want to launch faster.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+MIT License – Free to use in personal and commercial projects.
+
+## ⭐ Show Your Support
+
+Star this repo if you found it helpful!
+
+Built with ❤️ by an indie developer
+
+---
+
+**Follow for updates on X/Twitter** (add your handle if you have one)
